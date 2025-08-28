@@ -9,7 +9,6 @@ Este é meu **segundo projeto básico em Python**, um sistema completo de cadast
 - ✅ **Busca** por funcionários específicos
 - ✅ **Edição** de informações existentes
 - ✅ **Exclusão** de registros
-- ✅ **Armazenamento persistente** em arquivo JSON
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -54,16 +53,6 @@ O sistema apresenta um menu interativo no terminal com as seguintes opções:
 4. **Editar funcionário** - Atualize informações existentes
 5. **Excluir funcionário** - Remova registros do sistema
 6. **Sair** - Encerra o programa
-
-## 📊 Estrutura dos Dados
-
-Cada funcionário é armazenado com as seguintes informações:
-- ID único automático
-- Nome completo
-- Cargo/função
-- Salário
-- Departamento
-- Data de cadastro
 
 ## 🎓 Objetivos de Aprendizado
 
